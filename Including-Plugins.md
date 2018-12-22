@@ -31,7 +31,7 @@ This line does the work of the code which goes in the preload function, as quote
 
 The readme includes this alternative approach:
 
-`var config = {`
+`var config = {`\n
     `scene: {`
         `create: create,`
         `plugins: [ 'WeaponPlugin' ],`
