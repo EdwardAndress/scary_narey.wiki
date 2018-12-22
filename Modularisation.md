@@ -12,8 +12,8 @@ This is a straightforward way to start but isn't ideal as it inevitably ends up 
 
 When we attempted to re-produce this within our game, the sprite didn't appear. For reasons we didn't quite get to the bottom of, we needed these lines in our extended sprite class, whereas the Mario example didn't:
 
-this.scene.sys.displayList.add(this);
-this.scene.sys.updateList.add(this);
+`this.scene.sys.displayList.add(this);`
+`this.scene.sys.updateList.add(this);`
 
 We also generated the animations for the player from within the extended class.
 
