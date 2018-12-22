@@ -22,14 +22,16 @@ We also generated the animations for the player from within the extended class.
 
 This tutorial (https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-2-dynamic-platformer-3d68e73d494a) demonstrates a way of creating a custom player class which has a sprite as a component. Did it work for us? Did it Hell. With Phaser 3 there are generally many ways of doing the same thing. For example, you can add a sprite to a scene with:
 
-player = new Phaser.GameObjects.Sprite(scene, x, y, key, frame);
+`player = new Phaser.GameObjects.Sprite(scene, x, y, key, frame);`
 
 or...
 
-player = scene.physics.add.sprite(x, y, key, frame);
+`player = scene.physics.add.sprite(x, y, key, frame);`
 
 If you use the former, then you have to do things like adding the sprite to the physics subsystem (and display?) explicitly and this isn't brilliantly documented, making tutorials hard to adapt for existing projects. The (perfectly good!) implementation in the tutorial above didn't fit with our design and caused the scene not to render. In short, we'd need to know more about Phaser 3's internals to understand why. 
 
-So we took the simple step of creating a separate player class and simply adding a sprite to it in the constructor using 'new Phaser.GameObjects.Sprite(...)'.
+So we took the simple step of creating a separate player class and simply adding a sprite to it in the constructor using:
+
+`this.sprite = new Phaser.GameObjects.Sprite(...)`
 
 There's more work to be done here as we get a better grasp of the interdependencies between the different components of Phaser. 
