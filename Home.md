@@ -1,0 +1,3 @@
+# Title TBC Development Wiki
+
+The purpose of this wiki is to record the process of building a platform game in Phaser 3. It is written by two people learning the framework for the first time, coming with a working knowledge of Javascript (more ES3/5 than ES6 ) and several years' experience with other languages. It is not intended to suggest how things should be done; rather how we've ended up approaching them and - most importantly - the resources we've relied on to do so.
