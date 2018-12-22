@@ -31,15 +31,15 @@ This line does the work of the code which goes in the preload function, as quote
 
 The readme includes this alternative approach:
 
-`var config = {`\n
-    `scene: {`
-        `create: create,`
-        `plugins: [ 'WeaponPlugin' ],`
-        `map: {`
-            `'weapons': 'weapons'`
-        `}`
-    `}`
-`};`
+`var config = {
+    scene: {
+        create: create,
+        plugins: [ 'WeaponPlugin' ],
+        map: {
+            'weapons': 'weapons'
+        }
+    }
+};`
 
 We had to adapt this slightly, to reflect the fact that we're using a separate Scene class rather than directing Phaser 3 to scene related functions. To load the plugin we have this in the **game** config object, not the similar object which is passed to the Scene class constructor (this took a little working out):
 
