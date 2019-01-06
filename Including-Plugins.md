@@ -56,4 +56,4 @@ We had to adapt this slightly, to reflect the fact that we're using a separate S
 
 Once this is included it is then possible to talk to the plugin to a scene with something like:
 
-`var weapon = this.add.weapon(10, 'bullet');`
+`var weapon = this.weapons.add(10, 'bullet');`
